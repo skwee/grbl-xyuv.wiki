@@ -12,7 +12,9 @@ Here are the VCD-waveforms from the simulation:
 
 ![Wafeform segment-1-left](https://github.com/skwee/grbl-xyuv/blob/master/sim/images/segment-left-1.png?raw=true)
 
-[[Arduino-Uno-Pins|ArduinoUno]]
+[[Arduino-Uno-Pins (CNC-Shield)|ArduinoUno]]
+[[Arduino-Mega-Pins (Ramps 1.4)|ArduinoMega]]
+
 
 ## **To be done:**
 * Real live tests have to be made.
